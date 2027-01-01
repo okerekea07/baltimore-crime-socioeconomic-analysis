@@ -1,0 +1,101 @@
+Record_ID,CrimeDateTime,Description,Neighborhood,New_District,Weapon,Shooting,Inside_Outside,PremiseType,Month,Day_of_Week,Hour,Time_of_Day
+1,2025-12-20 07:00:00,COMMON ASSAULT,BARCLAY,EASTERN,OTHER,,O,STREET                                            ,December,Saturday,7,Morning
+2,2025-12-20 07:00:00,COMMON ASSAULT,BARCLAY,EASTERN,OTHER,,O,STREET                                            ,December,Saturday,7,Morning
+3,2025-12-20 15:00:00,FRAUD,PENN-FALLSWAY,CENTRAL,Not recorded,,I,DRUG STORE / MED  BLDG                            ,December,Saturday,15,Afternoon
+4,2025-12-20 21:00:00,AUTO THEFT,WAVERLY,NORTHERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,21,Evening
+5,2025-12-21 04:00:00,BURGLARY,ROSEMONT HOMEOWNERS/TENANTS,WESTERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Sunday,4,Night
+6,2025-12-20 13:00:00,COMMON ASSAULT,HOWARD PARK,NORTHWEST,OTHER,,I,GROCERY/CONFECTION                                ,December,Saturday,13,Afternoon
+7,2025-12-20 17:00:00,INTIMIDATION,POPPLETON,SOUTHWEST,Not recorded,,I,SCHOOL                                            ,December,Saturday,17,Afternoon
+8,2025-12-20 05:00:00,SEX OFFENSES,MOUNT VERNON,CENTRAL,Not recorded,,O,STREET                                            ,December,Saturday,5,Night
+9,2025-12-20 05:00:00,LARCENY,MOUNT VERNON,CENTRAL,Not recorded,,O,STREET                                            ,December,Saturday,5,Night
+10,2025-12-20 18:00:00,COMMON ASSAULT,MOSHER,WESTERN,PERSONAL_WEAPONS,,O,STREET                                            ,December,Saturday,18,Evening
+11,2025-12-20 20:00:00,FRAUD,FAIRFIELD AREA,SOUTHERN,Not recorded,,O,GAS STATION                                       ,December,Saturday,20,Evening
+12,2025-12-20 18:00:00,AUTO THEFT,ARMISTEAD GARDENS,EASTERN,Not recorded,,O,STREET                                            ,December,Saturday,18,Evening
+13,2025-12-21 03:00:00,BURGLARY,MID-TOWN BELVEDERE,CENTRAL,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Sunday,3,Night
+14,2025-12-20 13:00:00,FRAUD,RIVERSIDE,SOUTHERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,13,Afternoon
+15,2025-12-20 19:00:00,FRAUD,INNER HARBOR,CENTRAL,Not recorded,,O,OTHER - OUTSIDE                                   ,December,Saturday,19,Evening
+16,2025-12-20 10:00:00,LARCENY,HAMPDEN,NORTHERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,10,Morning
+17,2025-12-20 05:00:00,LARCENY FROM AUTO,MEDFIELD,NORTHERN,Not recorded,,O,STREET                                            ,December,Saturday,5,Night
+18,2025-12-20 07:00:00,LARCENY FROM AUTO,MEDFIELD,NORTHERN,Not recorded,,O,STREET                                            ,December,Saturday,7,Morning
+19,2025-12-21 01:00:00,LARCENY,RIVERSIDE,SOUTHERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Sunday,1,Night
+20,2025-12-21 04:00:00,LARCENY,FEDERAL HILL,SOUTHERN,Not recorded,,I,TAVERN/NIGHT CLUB                                 ,December,Sunday,4,Night
+21,2025-12-20 05:00:00,LARCENY FROM AUTO,DOWNTOWN,CENTRAL,Not recorded,,O,SHED/GARAGE                                       ,December,Saturday,5,Night
+22,2025-12-20 17:00:00,LARCENY FROM AUTO,NEW NORTHWOOD,NORTHEAST,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,17,Afternoon
+23,2025-12-20 17:00:00,FRAUD,NEW NORTHWOOD,NORTHEAST,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,17,Afternoon
+24,2025-12-20 17:00:00,FRAUD,NEW NORTHWOOD,NORTHEAST,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,17,Afternoon
+25,2025-12-21 01:00:00,ROBBERY,WINCHESTER,WESTERN,PERSONAL_WEAPONS,,I,OTHER/RESIDENTIAL                                 ,December,Sunday,1,Night
+26,2025-12-21 04:00:00,AUTO THEFT,WESTFIELD,NORTHEAST,Not recorded,,O,STREET                                            ,December,Sunday,4,Night
+27,2025-12-20 19:00:00,LARCENY FROM AUTO,GREEKTOWN,SOUTHEAST,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,19,Evening
+28,2025-12-21 00:00:00,VANDALISM,EDMONDSON VILLAGE,SOUTHWEST,Not recorded,,O,STREET                                            ,December,Sunday,0,Night
+29,2025-12-20 21:00:00,BURGLARY,DORCHESTER,NORTHWEST,Not recorded,,I,SCHOOL                                            ,December,Saturday,21,Evening
+30,2025-12-20 05:00:00,RAPE,COPPIN HEIGHTS/ASH-CO-EAST,WESTERN,PERSONAL_WEAPONS,,I,SCHOOL                                            ,December,Saturday,5,Night
+31,2025-12-20 20:00:00,FRAUD,FAIRFIELD AREA,SOUTHERN,Not recorded,,O,GAS STATION                                       ,December,Saturday,20,Evening
+32,2025-12-20 22:00:00,COMMON ASSAULT,CONCERNED CITIZENS OF FOREST PARK,NORTHWEST,OTHER,,O,STREET                                            ,December,Saturday,22,Evening
+33,2025-12-20 22:00:00,COMMON ASSAULT,CONCERNED CITIZENS OF FOREST PARK,NORTHWEST,PERSONAL_WEAPONS,,O,STREET                                            ,December,Saturday,22,Evening
+34,2025-12-18 04:00:00,ROBBERY,WALTHERSON,NORTHEAST,PERSONAL_WEAPONS,,I,OTHER/RESIDENTIAL                                 ,December,Thursday,4,Night
+35,2025-12-18 00:00:00,LARCENY FROM AUTO,CHESWOLDE,NORTHWEST,Not recorded,,O,SHED/GARAGE                                       ,December,Thursday,0,Night
+36,2025-12-18 04:00:00,AUTO THEFT,CEDMONT,NORTHEAST,Not recorded,,O,STREET                                            ,December,Thursday,4,Night
+37,2025-12-18 04:00:00,AUTO THEFT,CEDMONT,NORTHEAST,Not recorded,,O,STREET                                            ,December,Thursday,4,Night
+38,2025-12-17 22:00:00,AUTO THEFT,WALBROOK,NORTHWEST,Not recorded,,I,DAY CARE                                          ,December,Wednesday,22,Evening
+39,2025-12-17 20:00:00,COMMON ASSAULT,LAKE EVESHAM,NORTHERN,PERSONAL_WEAPONS,,I,OTHER/RESIDENTIAL                                 ,December,Wednesday,20,Evening
+40,2025-12-18 01:00:00,LARCENY FROM AUTO,CHARLES VILLAGE,NORTHERN,Not recorded,,O,STREET                                            ,December,Thursday,1,Night
+41,2025-12-18 00:00:00,LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES,CEDONIA,NORTHEAST,Not recorded,,O,SHED/GARAGE                                       ,December,Thursday,0,Night
+42,2025-12-17 20:00:00,BURGLARY,LAKE EVESHAM,NORTHERN,PERSONAL_WEAPONS,,I,OTHER/RESIDENTIAL                                 ,December,Wednesday,20,Evening
+43,2025-12-17 21:00:00,LARCENY,MIDDLE EAST,SOUTHEAST,Not recorded,,I,RELIGIOUS  INSTITUTION                            ,December,Wednesday,21,Evening
+44,2025-12-17 15:00:00,LARCENY,CENTRAL PARK HEIGHTS,NORTHERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Wednesday,15,Afternoon
+45,2025-12-17 19:00:00,COMMON ASSAULT,DOWNTOWN,CENTRAL,PERSONAL_WEAPONS,,I,PUBLIC BUILDING                                   ,December,Wednesday,19,Evening
+46,2025-12-18 03:00:00,LARCENY FROM AUTO,FRANKFORD,NORTHEAST,Not recorded,,O,SHED/GARAGE                                       ,December,Thursday,3,Night
+47,2025-12-18 03:00:00,LARCENY FROM AUTO,FRANKFORD,NORTHEAST,Not recorded,,O,SHED/GARAGE                                       ,December,Thursday,3,Night
+48,2025-12-17 20:00:00,VANDALISM,GREENMOUNT WEST,EASTERN,Not recorded,,O,STREET                                            ,December,Wednesday,20,Evening
+49,2025-12-17 07:00:00,LARCENY FROM AUTO,OTTERBEIN,SOUTHERN,Not recorded,,O,STREET                                            ,December,Wednesday,7,Morning
+50,2025-12-17 06:00:00,BURGLARY,HARBOR EAST,CENTRAL,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Wednesday,6,Morning
+51,2025-12-17 07:00:00,AGG. ASSAULT,EDGEWOOD,SOUTHWEST,KNIFE_CUTTING_INSTRUMENT,,I,OTHER/RESIDENTIAL                                 ,December,Wednesday,7,Morning
+52,2025-12-17 07:00:00,AGG. ASSAULT,GREENSPRING,NORTHERN,KNIFE_CUTTING_INSTRUMENT,,I,OTHER/RESIDENTIAL                                 ,December,Wednesday,7,Morning
+53,2025-12-17 08:00:00,LARCENY,BELAIR-EDISON,EASTERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Wednesday,8,Morning
+54,2025-12-17 07:00:00,LARCENY,COLDSTREAM HOMESTEAD MONTEBELLO,EASTERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Wednesday,7,Morning
+55,2025-12-17 05:00:00,COMMON ASSAULT,FELLS POINT,CENTRAL,PERSONAL_WEAPONS,,I,CONVENIENCE STORE                                 ,December,Wednesday,5,Night
+56,2025-12-17 05:00:00,VANDALISM,FELLS POINT,CENTRAL,PERSONAL_WEAPONS,,I,CONVENIENCE STORE                                 ,December,Wednesday,5,Night
+57,2025-12-17 06:00:00,COMMON ASSAULT,COLDSTREAM HOMESTEAD MONTEBELLO,EASTERN,PERSONAL_WEAPONS,,I,OTHER/RESIDENTIAL                                 ,December,Wednesday,6,Morning
+58,2025-12-17 06:00:00,BURGLARY,RESERVOIR HILL,WESTERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Wednesday,6,Morning
+59,2025-12-17 11:00:00,ROBBERY,DOWNTOWN,CENTRAL,FIREARM,,I,CONVENIENCE STORE                                 ,December,Wednesday,11,Morning
+60,2025-12-17 05:00:00,LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES,FRANKFORD,NORTHEAST,Not recorded,,O,SHED/GARAGE                                       ,December,Wednesday,5,Night
+61,2025-12-17 12:00:00,LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES,CENTRAL PARK HEIGHTS,NORTHERN,Not recorded,,O,STREET                                            ,December,Wednesday,12,Afternoon
+62,2025-12-17 05:00:00,VANDALISM,WASHINGTON HILL,CENTRAL,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Wednesday,5,Night
+63,2025-12-17 13:00:00,COMMON ASSAULT,FEDERAL HILL,SOUTHERN,PERSONAL_WEAPONS,,O,STREET                                            ,December,Wednesday,13,Afternoon
+64,2025-12-17 14:00:00,AGG. ASSAULT,PATTERSON PARK NEIGHBORHOOD,SOUTHEAST,ASPHYXIATION,,I,OTHER/RESIDENTIAL                                 ,December,Wednesday,14,Afternoon
+65,2025-12-17 11:00:00,AUTO THEFT,BELAIR-EDISON,EASTERN,Not recorded,,O,STREET                                            ,December,Wednesday,11,Morning
+66,2025-12-13 20:00:00,ROBBERY - COMMERCIAL,REMINGTON,NORTHERN,PERSONAL_WEAPONS,,I,DRUG STORE / MED  BLDG                            ,December,Saturday,20,Evening
+67,2025-12-14 04:00:00,VANDALISM,LAKELAND,SOUTHERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Sunday,4,Night
+68,2025-12-13 05:00:00,AGG. ASSAULT,MOUNT VERNON,CENTRAL,ASPHYXIATION,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,5,Night
+69,2025-12-13 05:00:00,ROBBERY,DOWNTOWN,CENTRAL,HANDGUN,,O,STREET                                            ,December,Saturday,5,Night
+70,2025-12-13 05:00:00,HOMICIDE,FAIRFIELD AREA,SOUTHERN,FIREARM,,O,SHED/GARAGE                                       ,December,Saturday,5,Night
+71,2025-12-13 06:00:00,VANDALISM,BOYD-BOOTH,SOUTHWEST,Not recorded,,O,STREET                                            ,December,Saturday,6,Morning
+72,2025-12-13 11:00:00,VANDALISM,DUNBAR-BROADWAY,SOUTHEAST,Not recorded,,I,DRUG STORE / MED  BLDG                            ,December,Saturday,11,Morning
+73,2025-12-13 05:00:00,COMMON ASSAULT,FRANKFORD,NORTHEAST,PERSONAL_WEAPONS,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,5,Night
+74,2025-12-14 00:00:00,ROBBERY,DOWNTOWN,CENTRAL,PERSONAL_WEAPONS,,I,LIQUOR STORE                                      ,December,Sunday,0,Night
+75,2025-12-14 00:00:00,COMMON ASSAULT,COLDSTREAM HOMESTEAD MONTEBELLO,EASTERN,PERSONAL_WEAPONS,,I,OTHER/RESIDENTIAL                                 ,December,Sunday,0,Night
+76,2025-12-13 22:00:00,LARCENY,PARK CIRCLE,NORTHERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,22,Evening
+77,2025-12-14 01:00:00,INTIMIDATION,HAMPDEN,NORTHERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Sunday,1,Night
+78,2025-12-14 01:00:00,AUTO THEFT,PATTERSON PLACE,SOUTHEAST,Not recorded,,O,SHED/GARAGE                                       ,December,Sunday,1,Night
+79,2025-12-14 01:00:00,BURGLARY,ABELL,NORTHERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Sunday,1,Night
+80,2025-12-13 19:00:00,LARCENY,GREEKTOWN,SOUTHEAST,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,19,Evening
+81,2025-12-13 19:00:00,SHOPLIFTING,BELVEDERE,NORTHERN,Not recorded,,I,CONVENIENCE STORE                                 ,December,Saturday,19,Evening
+82,2025-12-13 17:00:00,AUTO THEFT,EAST BALTIMORE MIDWAY,EASTERN,Not recorded,,O,SHED/GARAGE                                       ,December,Saturday,17,Afternoon
+83,2025-12-13 20:00:00,AGG. ASSAULT,BEECHFIELD,SOUTHWEST,ASPHYXIATION,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,20,Evening
+84,2025-12-13 21:00:00,COMMON ASSAULT,DOWNTOWN,CENTRAL,PERSONAL_WEAPONS,,O,STREET                                            ,December,Saturday,21,Evening
+85,2025-12-13 20:00:00,LARCENY FROM AUTO,GARWYN OAKS,NORTHWEST,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,20,Evening
+86,2025-12-13 07:00:00,VANDALISM,BROOKLYN,SOUTHERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,7,Morning
+87,2025-12-14 04:00:00,VANDALISM,BELAIR-EDISON,EASTERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Sunday,4,Night
+88,2025-12-14 04:00:00,COMMON ASSAULT,BRIDGEVIEW/GREENLAWN,WESTERN,PERSONAL_WEAPONS,,I,OTHER/RESIDENTIAL                                 ,December,Sunday,4,Night
+89,2025-12-13 07:00:00,COMMON ASSAULT,SANDTOWN-WINCHESTER,WESTERN,PERSONAL_WEAPONS,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,7,Morning
+90,2025-12-13 14:00:00,ROBBERY,PLEASANT VIEW GARDENS,CENTRAL,HANDGUN,,O,STREET                                            ,December,Saturday,14,Afternoon
+91,2025-12-13 12:00:00,LARCENY,PENROSE/FAYETTE STREET OUTREACH,SOUTHWEST,PERSONAL_WEAPONS,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,12,Afternoon
+92,2025-12-14 00:00:00,LARCENY FROM AUTO,FRANKFORD,NORTHEAST,Not recorded,,O,STREET                                            ,December,Sunday,0,Night
+93,2025-12-13 20:00:00,INTIMIDATION,OTTERBEIN,SOUTHERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,20,Evening
+94,2025-12-13 16:00:00,FRAUD,PATTERSON PLACE,SOUTHEAST,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,16,Afternoon
+95,2025-12-13 16:00:00,LARCENY FROM AUTO,LOCH RAVEN,NORTHEAST,Not recorded,,O,STREET                                            ,December,Saturday,16,Afternoon
+96,2025-12-13 14:00:00,VANDALISM,ARMISTEAD GARDENS,EASTERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Saturday,14,Afternoon
+97,2025-12-14 00:00:00,ROBBERY,JONESTOWN,CENTRAL,PERSONAL_WEAPONS,,O,STREET                                            ,December,Sunday,0,Night
+98,2025-12-09 06:00:00,LARCENY,MID-GOVANS,NORTHERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Tuesday,6,Morning
+99,2025-12-09 20:00:00,LARCENY,AUCHENTOROLY-PARKWOOD,WESTERN,Not recorded,,I,OTHER/RESIDENTIAL                                 ,December,Tuesday,20,Evening
+100,2025-12-09 23:00:00,INTIMIDATION,MCELDERRY PARK,SOUTHEAST,Not recorded,,O,STREET                                            ,December,Tuesday,23,Evening

@@ -15,7 +15,7 @@ The initial plan considered 2022–2024 crime, Census tract ACS income/age/popul
 - Selected relevant descriptive and date, district and neighborhood columns.
 - Sixteen missing neighborhoods labeled Unknown. Missing weapon information labeled Not recorded; missing ages remained blank.
 - Derived month, weekday, hour, and time bands (night 00–05, morning 06–11, afternoon 12–17, evening 18–23).
-- Verified raw and cleaned crime inputs against the final monthly aggregate table. Incident-level files remain in the separate private archive.
+- Verified raw and cleaned crime inputs against the final monthly aggregate table. All 53,893 record-level rows are included in the public monthly extracts; original unchanged source files remain separate.
 
 ## Milestone D — analysis
 
@@ -35,4 +35,4 @@ The final report (December 18, 2026) concludes that recorded crime patterns by l
 
 ## Original reports
 
-The unchanged Milestones A, B, C, D, E and the E five-figure planning document are retained in the separate private source/coursework archive. The five-figure planning document contains screenshot placeholders; the earlier E report has embedded figures. The portfolio project summarizes them rather than representing unfinished placeholders as completed charts.
+The original Milestones A–F and the E five-figure planning document are included in [milestones/](milestones/). The five-figure planning and final report documents contain original screenshot placeholders; the E report has embedded figures. The [complete walkthrough](workflow_and_interpretation.md) supplies all five actual charts and interpretations, and the [presentation](../presentation/Baltimore_Crime_Project.pptx) provides the seven-slide summary.

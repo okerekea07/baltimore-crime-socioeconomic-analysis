@@ -1,6 +1,6 @@
 # Data dictionary
 
-All supplied datasets are aggregate tables; each crime and employment row represents a calendar month in Baltimore City, Maryland.
+The monthly aggregate tables contain one row per calendar month in Baltimore City, Maryland. Individual cleaned records are supplied separately in `data/incidents/`.
 
 | Field | Definition | Unit / source |
 |---|---|---|
@@ -22,6 +22,24 @@ All supplied datasets are aggregate tables; each crime and employment row repres
 | Estimate_Date | Date to which the estimate applies | ISO date |
 | Geography | Geographic area of the estimate | Text |
 
-Employment fields are blank for October 2025, not zero. The original reference dataset contains the calculated rate rounded to four decimals. Data files contain no incident-level identifiers.
+Employment fields are blank for October 2025, not zero. The original reference dataset contains the calculated rate rounded to four decimals. The aggregate tables contain no individual record identifiers.
 
-The optional cleaned source expected by `analyze.py` contains `CrimeDateTime` (recorded date and time), `New_District` (police district) ; the script calculates the time band from the timestamp. No source-level rows are written to repository outputs.
+## Incident-level dataset
+
+| Field | Definition |
+|---|---|
+| Record_ID | Sequential project-local row identifier (not a police case or source ID). |
+| CrimeDateTime | Recorded incident date and hour; minutes/seconds suppressed. |
+| Description | Reported offense category. |
+| Neighborhood | Reported neighborhood; missing source entries marked Unknown. |
+| New_District | Police district used in the coursework. |
+| Weapon | Reported weapon category; Not recorded does not mean none. |
+| Shooting | Shooting indicator as present in source, blank if unavailable. |
+| Inside_Outside | Reported indoor/outdoor classification, possibly blank. |
+| PremiseType | Reported premise category, possibly blank. |
+| Month | Calendar month. |
+| Day_of_Week | Day of week from recorded date. |
+| Hour | Hour of day (0–23). |
+| Time_of_Day | Night 00–05, Morning 06–11, Afternoon 12–17, Evening 18–23. |
+
+Victim age, exact coordinates, and police source IDs were omitted from this portfolio copy. The original academic data dictionary in `data/sources/` documents the original fields and combined table. `analyze.py` uses only CrimeDateTime and New_District for the record-level aggregation.

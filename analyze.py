@@ -16,9 +16,12 @@ KEYS = ["Year", "Month_Number"]
 LABOR = ["Labor_Force", "Employed", "Unemployed", "Unemployment_Rate"]
 
 
-def aggregate_crime(path):
-    # Read only the three fields needed for aggregation from the cleaned file.
-    crime = pd.read_csv(path, usecols=["CrimeDateTime", "New_District"])
+def aggregate_crime(paths):
+    # Read only the date/time and district fields needed for aggregation.
+    if isinstance(paths, Path):
+        paths = [paths]
+    crime = pd.concat([pd.read_csv(path, usecols=["CrimeDateTime", "New_District"])
+                       for path in paths], ignore_index=True)
     dates = pd.to_datetime(crime["CrimeDateTime"], errors="coerce", format="mixed")
     if dates.isna().any():
         raise ValueError("Some crime dates could not be parsed.")
@@ -123,9 +126,19 @@ def analyze(df):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--crime-file", type=Path, help="Optional local raw or cleaned incident CSV (not included).")
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument("--crime-file", type=Path, help="A single local raw or cleaned incident CSV.")
+    source.add_argument("--incident-dir", type=Path, help="Directory of the supplied monthly incident-level CSV.gz files.")
     args = parser.parse_args()
-    crime = aggregate_crime(args.crime_file) if args.crime_file else pd.read_csv(DATA / "crime_monthly.csv")
+    if args.incident_dir:
+        files = sorted(args.incident_dir.glob("crime_2025_*.csv.gz"))
+        if len(files) != 12:
+            raise ValueError("Expected twelve monthly incident-level files.")
+        crime = aggregate_crime(files)
+    elif args.crime_file:
+        crime = aggregate_crime(args.crime_file)
+    else:
+        crime = pd.read_csv(DATA / "crime_monthly.csv")
     result = combine(crime)
     reference = pd.read_csv(DATA / "monthly_combined_reference.csv")
     pd.testing.assert_frame_equal(result[reference.columns].reset_index(drop=True),

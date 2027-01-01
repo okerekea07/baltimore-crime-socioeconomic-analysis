@@ -6,7 +6,27 @@
 
 This project examines reported crime patterns in Baltimore City in 2025 and explores how monthly employment and unemployment figures relate to reported crime. It combines police records, labor force data and a population estimate using Python and Excel.
 
-The original coursework analyzed 53,893 Group A crime records. This portfolio edition uses monthly aggregate data so the analysis can be reproduced without sharing individual incident dates, ages, addresses or coordinates.
+The original coursework analyzed 53,893 Group A crime records. This portfolio contains all 53,893 individual cleaned records in twelve monthly compressed CSVs, the monthly aggregate tables, original milestone documents, the seven-slide presentation, Python workflow, Excel analysis, and visualizations. The public record-level copies retain each row and the analytical categories while omitting victim age, exact coordinates, and original record identifiers; timestamps are rounded down to the hour. These safeguards preserve the results without republishing details unnecessary for the analysis.
+
+## Start here
+
+- [Step-by-step project walkthrough and data interpretation](reports/workflow_and_interpretation.md)
+- [Original seven-slide PowerPoint](presentation/Baltimore_Crime_Project.pptx) | [PDF presentation](presentation/Baltimore_Crime_Project.pdf)
+- [Incident-level dataset: all 53,893 records](data/incidents/README.md) | [100-row CSV preview](data/incidents/incident_data_sample.csv)
+- [Excel workbook with charts](workbook/Baltimore_2025_Analysis_with_Charts.xlsx)
+
+## Academic milestones
+
+| Stage | Work performed | Original document |
+|---|---|---|
+| A | Research question and project proposal | [Proposal](reports/milestones/A_Project_Proposal.docx) |
+| B | Data collection plan and source selection | [Data collection](reports/milestones/B_Data_Collection.docx) |
+| C | Filter, clean and derive new variables | [Data cleaning](reports/milestones/C_Data_Cleaning.docx) |
+| D | Join, summarize and calculate associations | [Data analysis](reports/milestones/D_Data_Analysis.docx) |
+| E | Visualizations and interpretation | [Visualization report](reports/milestones/E_Visualization_and_Interpretation.docx) · [Five-figure plan](reports/milestones/E_Five_Figure_Plan.docx) |
+| F | Final research report and ethical discussion | [Final report](reports/milestones/F_Final_Report.docx) |
+
+The milestone documents are preserved as coursework snapshots. The five-figure plan and final report have original figure insertion placeholders; the linked walkthrough below includes all five actual visualizations and interpretations.
 
 ## Coursework background
 
@@ -64,17 +84,34 @@ python analyze.py
 
 The script recreates `data/monthly_combined.csv`, prints the findings, and saves five charts in `charts/`.
 
-If you have the original, locally cleaned incident dataset with fields `CrimeDateTime` and `New_District`, you can also recreate the monthly crime summaries from that file:
+To recreate the results from every individual record instead of the aggregate input, run:
+
+```bash
+python analyze.py --incident-dir data/incidents
+```
+
+The script reads all twelve monthly CSV.gz files, groups crime records by month, district and time of day, computes the same combined table, and checks it against the coursework reference. You can also create one uncompressed CSV from the twelve files:
+
+```bash
+python combine_incident_data.py
+```
+
+If you have the original locally cleaned incident dataset, the script accepts it as an alternative:
 
 ```bash
 python analyze.py --crime-file /path/to/Baltimore_2025_Group_A_Crime_Cleaned.csv
 ```
 
-The original incident-level CSV is not included in the GitHub draft; it is retained in the separate private source and coursework archive. Use either the original NIBRS export or the previously cleaned 2025 file as the optional input. The default analysis starts from the supplied aggregate summaries rather than downloading or cleaning the original publisher's raw data.
+The unchanged, multi-year source export and original cleaned CSV containing exact coordinates and ages remain outside the repository. The [Open Baltimore source](https://data.baltimorecity.gov/datasets/204beefe92a645d79fdf0969957bbdf8) provides original public records. The bundled monthly record-level copies preserve all 2025 records in the analysis. The default analysis starts from the supplied aggregate summaries; the incident directory option recomputes them directly.
 
 ## Project files
 
 - `analyze.py` — aggregation, joining, validation, statistics and chart generation.
+- `combine_incident_data.py` — combine the supplied 12 record-level datasets into one CSV.
+- `data/incidents/` — all 53,893 cleaned records, organized by month, and a CSV preview.
+- `presentation/` — original short presentation in PPTX and PDF.
+- `reports/milestones/` — original proposal through final report.
+- `reports/workflow_and_interpretation.md` — readable walkthrough with methodology and interpretation of every chart.
 - `data/` — monthly crime, employment and population snapshots; reference and regenerated combined tables.
 - `data_dictionary.md` — field definitions and units.
 - `workbook/` — latest eight-tab Excel analysis with charts (December 12, 2026), the matching earlier workbook and the final unemployment scatterplot workbook.
@@ -98,7 +135,7 @@ The original incident-level CSV is not included in the GitHub draft; it is retai
 - U.S. Bureau of Labor Statistics, [Baltimore-Columbia-Towson labor force table](https://www.bls.gov/regions/mid-atlantic/data/xg-tables/ro3fx9517.htm) (Baltimore City, Md. LAUS rows; not the metropolitan totals).
 - U.S. Census Bureau, [Baltimore city, Maryland QuickFacts](https://www.census.gov/quickfacts/fact/table/baltimorecitymaryland) (July 1, 2025 population estimate, Vintage 2025).
 
-The data files are snapshots and aggregates from the original coursework. Confirm publisher terms and any course publication rules before making the repository public.
+The data files are coursework snapshots and derived tables. Baltimore City makes data published on Open Baltimore reusable under [City Code § 9-8](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-8). The source agencies are credited; the portfolio does not imply endorsement.
 
 ## Portfolio edition
 
