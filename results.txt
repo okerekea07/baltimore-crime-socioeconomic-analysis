@@ -1,0 +1,67 @@
+Missing values:
+ Year                      0
+Month_Number              0
+Month                     0
+Crime_Record_Count        0
+Crime_Central             0
+Crime_Eastern             0
+Crime_Northeast           0
+Crime_Northern            0
+Crime_Northwest           0
+Crime_Southeast           0
+Crime_Southern            0
+Crime_Southwest           0
+Crime_Western             0
+Crime_Morning             0
+Crime_Afternoon           0
+Crime_Evening             0
+Crime_Night               0
+Labor_Force               1
+Employed                  1
+Unemployed                1
+Unemployment_Rate         1
+Population_Estimate       0
+Crime_Records_Per_100k    0
+dtype: int64
+
+Descriptive statistics:
+        Crime_Record_Count  Labor_Force  ...  Unemployed  Unemployment_Rate
+count               12.00        11.00  ...       11.00              11.00
+mean              4491.08    282250.09  ...    14782.64               5.22
+std                367.34      1517.10  ...     1347.79               0.46
+min               3711.00    280341.00  ...    12480.00               4.40
+25%               4343.00    281136.00  ...    13903.00               4.95
+50%               4601.50    282291.00  ...    14525.00               5.10
+75%               4754.00    282938.50  ...    15560.00               5.50
+max               4845.00    284879.00  ...    17198.00               6.00
+
+[8 rows x 5 columns]
+
+Total crime records: 53893
+Annual records per 100,000: 9454.96
+District counts:
+ Central      7621
+Southeast    7440
+Southern     6417
+Northern     6102
+Northeast    5744
+Western      5501
+Northwest    5072
+Eastern      5001
+Southwest    4995
+dtype: int64
+Time-of-day counts:
+ Morning       7543
+Afternoon    13325
+Evening      17149
+Night        15876
+dtype: int64
+Employment comparisons (Pearson correlation):
+ Crime_Record_Count    1.000
+Labor_Force           0.363
+Employed              0.093
+Unemployed            0.345
+Unemployment_Rate     0.350
+Name: Crime_Record_Count, dtype: float64
+Unemployment rate vs. crime count: r=0.350, n=11
+Correlation is observational and does not establish causation.

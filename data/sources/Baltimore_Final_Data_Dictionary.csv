@@ -1,0 +1,40 @@
+Dataset,Column,Classification,Definition,Source
+Original crime,RowID,Identifier,"Unique record identifier, not necessarily unique incident.",Uploaded cleaned crime CSV
+Original crime,CrimeDateTime,Datetime,Recorded crime date and time.,Uploaded cleaned crime CSV
+Original crime,Description,Nominal,Recorded offense description.,Uploaded cleaned crime CSV
+Original crime,Neighborhood,Nominal,Recorded neighborhood; Unknown is missing label.,Uploaded cleaned crime CSV
+Original crime,New_District,Nominal,"Police district, not Census geography.",Uploaded cleaned crime CSV
+Original crime,Weapon,Nominal,Recorded weapon category; Not recorded is missing information.,Uploaded cleaned crime CSV
+Original crime,Shooting,Nominal,Y indicates shooting flag; blank is not confirmed no.,Uploaded cleaned crime CSV
+Original crime,Age,Numeric,Recorded age in years; role not independently verified; blank unknown.,Uploaded cleaned crime CSV
+Original crime,Inside_Outside,Nominal,"I inside, O outside; blank unknown.",Uploaded cleaned crime CSV
+Original crime,PremiseType,Nominal,Recorded premises or location type.,Uploaded cleaned crime CSV
+Original crime,Latitude,Numeric,Latitude in decimal degrees.,Uploaded cleaned crime CSV
+Original crime,Longitude,Numeric,Longitude in decimal degrees.,Uploaded cleaned crime CSV
+Original crime,Month,Ordered categorical,Calendar month derived from crime date; combined file month label.,Uploaded cleaned crime CSV
+Original crime,Day_of_Week,Ordered categorical,Weekday derived from date.,Uploaded cleaned crime CSV
+Original crime,Hour,Discrete numeric,Hour 0–23 derived from timestamp.,Uploaded cleaned crime CSV
+Original crime,Time_of_Day,Ordered categorical,"Night 0–5, Morning 6–11, Afternoon 12–17, Evening 18–23.",Uploaded cleaned crime CSV
+Combined monthly,Year,Discrete numeric,Calendar year.,Uploaded crime CSV / derived
+Combined monthly,Month_Number,Ordered integer,Calendar month 1–12.,Uploaded crime CSV / derived
+Combined monthly,Month,Ordered categorical,Calendar month derived from crime date; combined file month label.,Uploaded crime CSV / derived
+Combined monthly,Crime_Record_Count,Discrete numeric,"Number of crime records, not necessarily distinct incidents.",Uploaded crime CSV / derived
+Combined monthly,Labor_Force,Discrete numeric,Citywide employed plus unemployed residents in civilian labor force.,BLS LAUS
+Combined monthly,Employed,Discrete numeric,Citywide employed residents.,BLS LAUS
+Combined monthly,Unemployed,Discrete numeric,Citywide unemployed residents under BLS definition.,BLS LAUS
+Combined monthly,Unemployment_Rate,Continuous numeric,Citywide unemployed as percent of civilian labor force; not seasonally adjusted.,BLS LAUS
+Combined monthly,Crime_Central,Discrete numeric,Crime record count in Central police district for month.,Uploaded crime CSV / derived
+Combined monthly,Crime_Eastern,Discrete numeric,Crime record count in Eastern police district for month.,Uploaded crime CSV / derived
+Combined monthly,Crime_Northeast,Discrete numeric,Crime record count in Northeast police district for month.,Uploaded crime CSV / derived
+Combined monthly,Crime_Northern,Discrete numeric,Crime record count in Northern police district for month.,Uploaded crime CSV / derived
+Combined monthly,Crime_Northwest,Discrete numeric,Crime record count in Northwest police district for month.,Uploaded crime CSV / derived
+Combined monthly,Crime_Southeast,Discrete numeric,Crime record count in Southeast police district for month.,Uploaded crime CSV / derived
+Combined monthly,Crime_Southern,Discrete numeric,Crime record count in Southern police district for month.,Uploaded crime CSV / derived
+Combined monthly,Crime_Southwest,Discrete numeric,Crime record count in Southwest police district for month.,Uploaded crime CSV / derived
+Combined monthly,Crime_Western,Discrete numeric,Crime record count in Western police district for month.,Uploaded crime CSV / derived
+Combined monthly,Crime_Morning,"Quantitative, discrete",Monthly count of crime records during 06:00–11:59.,Uploaded cleaned crime CSV
+Combined monthly,Crime_Afternoon,"Quantitative, discrete",Monthly count of crime records during 12:00–17:59.,Uploaded cleaned crime CSV
+Combined monthly,Crime_Evening,"Quantitative, discrete",Monthly count of crime records during 18:00–23:59.,Uploaded cleaned crime CSV
+Combined monthly,Crime_Night,"Quantitative, discrete",Monthly count of crime records during 00:00–05:59.,Uploaded cleaned crime CSV
+Combined monthly,Population_Estimate,Quantitative discrete,"July 1, 2025 citywide resident population estimate; same annual estimate used for every month, not monthly or district population.",U.S. Census Bureau Vintage 2025
+Combined monthly,Crime_Records_Per_100k,Quantitative continuous,"Monthly crime record count divided by annual citywide population estimate multiplied by 100,000.",Calculated from BPD and Census
